@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .mytable{
+    width:80%;
+    border: 1px;
+    margin:auto;
+    }
+    /* .mytable td:first-child{
+        background:Red
+    } */
+    .mytable tr:first-child td{background:gray}
+    .circlepic{
+        width: 200px;
+        height:200px;
+        border-radius: 50%;
+    }
+    .rectpic{
+        width:300px;
+        height:200px;
+        border-radius: 0;
+    }
+
+    </style>
+</head>
+<body>
+    <table border="1" cellspacing="0" width="100%" class="mytable">
+        <tr>
+        <td>SN</td>
+        <td>Name</td>
+        <td>email</td>
+        <td>image</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>purush</td>
+        <td>p@gmail.com</td>
+        <td><img src="donkey.webp" alt"purush_photo" class="circlepic"></td>
+        
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>sam</td>
+        <td>s@gmail.com</td>
+        <td><img src="donkey.webp" alt"sam_photo" class="rectpic" ></td>
+    </tr>
+    </table>
+    
+</body>
+</html>

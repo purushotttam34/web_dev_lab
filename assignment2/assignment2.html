@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Book Registration</title>
+
+    <style>
+        /* General Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Main Container */
+        .container {
+            width: 85%;
+            margin: auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        /* Heading Styling */
+        h1 {
+            color: white;
+            background-color: #243b55;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h2 {
+            color: #243b55;
+            border-bottom: 2px solid #243b55;
+            padding-bottom: 8px;
+        }
+
+        h3, h4, h5, h6 {
+            color: #456b91;
+        }
+
+        /* Paragraph Styling */
+        p {
+            color: #444;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* Image Styling */
+        img {
+            display: block;
+            width: 400px;
+            max-width: 100%;
+            height: 250px;
+            object-fit: cover;
+            margin: 15px auto;
+            border-radius: 8px;
+        }
+
+        /* Table Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            margin-bottom: 25px;
+        }
+
+        th {
+            background-color: #243b55;
+            color: white;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: center;
+        }
+
+        tr:nth-child(even) {
+            background-color: #eef2f7;
+        }
+
+        /* Form Styling */
+        form {
+            background-color: #f2f5f9;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        label {
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 8px;
+        }
+
+        input, select, textarea {
+            padding: 10px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 95%;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+        }
+
+        /* Button Styling */
+        input[type="submit"] {
+            background-color: #243b55;
+            color: white;
+            border: none;
+            cursor: pointer;
+            padding: 12px 25px;
+        }
+
+        input[type="reset"] {
+            background-color: #777;
+            color: white;
+            border: none;
+            cursor: pointer;
+            padding: 12px 25px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #456b91;
+        }
+
+        input[type="reset"]:hover {
+            background-color: #555;
+        }
+
+        /* Footer Styling */
+        footer {
+            text-align: center;
+            background-color: #243b55;
+            color: white;
+            padding: 12px;
+            margin-top: 25px;
+        }
+
+        hr {
+            margin: 25px 0;
+            border: 1px solid #ddd;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Welcome to Our Library</h1>
+
+    <h2>Library Book Registration System</h2>
+    <h3>Register Today and Explore Books</h3>
+    <h4>Read More, Learn More</h4>
+    <h5>Knowledge is Power</h5>
+    <h6>Thank You for Visiting!</h6>
+
+    <hr>
+
+    <h2>About Our Library</h2>
+
+    <p>
+        Welcome to our library. Our library provides a wide
+        collection of books for students and readers.
+        You can register and borrow books for a limited period.
+    </p>
+
+    <p>
+        Our main objective is to encourage reading habits
+        and provide quality educational resources to everyone.
+    </p>
+
+    <h2>Our Library</h2>
+
+    <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66"
+         alt="Library Books">
+
+    <hr>
+
+    <h2>Available Books</h2>
+
+    <table>
+        <tr>
+            <th>Book ID</th>
+            <th>Book Name</th>
+            <th>Author</th>
+            <th>Category</th>
+        </tr>
+
+        <tr>
+            <td>101</td>
+            <td>Introduction to Python</td>
+            <td>John Smith</td>
+            <td>Programming</td>
+        </tr>
+
+        <tr>
+            <td>102</td>
+            <td>Computer Networks</td>
+            <td>Andrew Tanenbaum</td>
+            <td>Technology</td>
+        </tr>
+
+        <tr>
+            <td>103</td>
+            <td>Rich Dad Poor Dad</td>
+            <td>Robert Kiyosaki</td>
+            <td>Finance</td>
+        </tr>
+
+        <tr>
+            <td>104</td>
+            <td>Wings of Fire</td>
+            <td>APJ Abdul Kalam</td>
+            <td>Biography</td>
+        </tr>
+    </table>
+
+    <h2>Library Membership Plans</h2>
+
+    <table>
+        <tr>
+            <th>Plan</th>
+            <th>Duration</th>
+            <th>Books Allowed</th>
+            <th>Fee</th>
+        </tr>
+
+        <tr>
+            <td>Basic</td>
+            <td>7 Days</td>
+            <td>1 Book</td>
+            <td>Rs. 100</td>
+        </tr>
+
+        <tr>
+            <td>Standard</td>
+            <td>15 Days</td>
+            <td>2 Books</td>
+            <td>Rs. 200</td>
+        </tr>
+
+        <tr>
+            <td>Premium</td>
+            <td>30 Days</td>
+            <td>4 Books</td>
+            <td>Rs. 400</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h2>Library Registration Form</h2>
+
+    <form>
+
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname"
+               placeholder="Enter your full name" required>
+        <br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email"
+               placeholder="Enter your email" required>
+        <br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="tel" name="phone"
+               placeholder="Enter phone number">
+        <br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        <label>Select Book:</label><br>
+        <select name="book">
+            <option value="">-- Select a Book --</option>
+            <option>Introduction to Python</option>
+            <option>Computer Networks</option>
+            <option>Rich Dad Poor Dad</option>
+            <option>Wings of Fire</option>
+        </select>
+        <br><br>
+
+        <label>Registration Date:</label><br>
+        <input type="date" name="date">
+        <br><br>
+
+        <label>Borrowing Duration:</label><br>
+        <select name="duration">
+            <option>7 Days</option>
+            <option>15 Days</option>
+            <option>30 Days</option>
+        </select>
+        <br><br>
+
+        <label>Address:</label><br>
+        <textarea name="address" rows="4"
+                  placeholder="Enter your address"></textarea>
+        <br><br>
+
+        <input type="checkbox" name="terms" required>
+        I agree to the library rules and regulations.
+        <br><br>
+
+        <input type="submit" value="Register Now">
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+</div>
+
+<footer>
+    <p style="color:white;">
+        &copy; 2026 Library Book Registration System
+    </p>
+</footer>
+
+</body>
+</html>
